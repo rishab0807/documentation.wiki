@@ -1,1 +1,1 @@
-Welcome to the test wiki!
+Welcome to the documentation wiki!
